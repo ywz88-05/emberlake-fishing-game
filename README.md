@@ -4,7 +4,7 @@
 ![rank](https://make.fun/badge/best-fishing-game-20261213-1200/ywz88-05/emberlake-fishing-game/rank.svg)
 ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/ywz88-05/emberlake-fishing-game/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
+Entry for the [make.fun best fishing game bounty](https://make.fun/bounty/best-fishing-game-20261213-1200).
 
 A complete fishing game for the make.fun best-fishing-game bounty. Single self-contained
 `game/index.html`, offline, keyboard + mouse.
